@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:black;
+}
+
+header {
+    background-color: blue;
+    padding: 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.back-button {
+    margin-top: 0 auto;
+    cursor: pointer;
+    font-size: 24px;
+    transition: transform 0.2s ease-in-out;
+    background-color: transparent;
+    border: none;
+    width: 5%;
+}
+
+.back-button i {
+    font-size: 36px;
+}
+
+.back-button:hover {
+    transform: scale(1.2);
+}
+
+h1 {
+    margin: 0 auto;
+    font-size: 24px;
+}
+
+span{
+    color: white;
+}
